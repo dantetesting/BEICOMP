@@ -49,18 +49,6 @@
     },
     {
         "competitor": "Hartono",
-        "title": "Hitachi Year End Sale ~ Discount up to Rp1 Juta",
-        "startDate": "2026-10-21",
-        "endDate": "2026-12-02",
-        "details": "Periode Promo: Oct 21, 2026 - Dec 2, 2026",
-        "url": "https://myhartono.com/?dispatch=categories.view&category_id=674",
-        "product_name": "Hitachi Year End Sale ~ Discount up to Rp1 Juta",
-        "model_number": "",
-        "normal_price": "",
-        "promo_price": ""
-    },
-    {
-        "competitor": "Hartono",
         "title": "Remington Beauty Care DISKON hingga 60%",
         "startDate": "2026-11-25",
         "endDate": "2027-01-04",
@@ -109,6 +97,18 @@
     },
     {
         "competitor": "Hartono",
+        "title": "GRATIS Dreame Hair Mini min belanja 8jt!",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-31",
+        "details": "Periode Promo: Dec 1, 2026 - Dec 31, 2026",
+        "url": "https://myhartono.com/?dispatch=categories.view&category_id=12455",
+        "product_name": "GRATIS Dreame Hair Mini min belanja 8jt!",
+        "model_number": "",
+        "normal_price": "",
+        "promo_price": ""
+    },
+    {
+        "competitor": "Hartono",
         "title": "SPECIAL PRICE! Bosch Mixer Accessory Baking Sensation Set MUZS2BS",
         "startDate": "2026-11-04",
         "endDate": "2026-12-31",
@@ -135,8 +135,8 @@
         "competitor": "Hartono",
         "title": "Midea Smart Home Paling Ideal!",
         "startDate": "2026-10-01",
-        "endDate": "2026-12-31",
-        "details": "Periode Promo: Oct 1, 2026 - Dec 31, 2026",
+        "endDate": "2026-12-06",
+        "details": "Periode Promo: Oct 1, 2026 - Dec 6, 2026",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=576",
         "product_name": "Midea Smart Home Paling Ideal!",
         "model_number": "",
@@ -163,18 +163,6 @@
         "details": "Periode Promo: Nov 17, 2026 - Dec 31, 2026",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=11619",
         "product_name": "DISCOUNT up to 50% ~ Tefal Cookware ~ Everyday Cooking!",
-        "model_number": "",
-        "normal_price": "",
-        "promo_price": ""
-    },
-    {
-        "competitor": "Hartono",
-        "title": "Clearance SPECIAL PRICE! Cuckoo Low Watt Rice Cooker 1.8 L CR-1095",
-        "startDate": "2026-11-23",
-        "endDate": "2026-12-31",
-        "details": "Periode Promo: Nov 23, 2026 - Dec 31, 2026",
-        "url": "https://myhartono.com/?dispatch=products.view&product_id=123667",
-        "product_name": "Clearance SPECIAL PRICE! Cuckoo Low Watt Rice Cooker 1.8 L CR-1095",
         "model_number": "",
         "normal_price": "",
         "promo_price": ""
@@ -229,6 +217,18 @@
     },
     {
         "competitor": "Hartono",
+        "title": "TV Ready Get Benefit - Dapatkan Hadiah Langsung",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-31",
+        "details": "Periode Promo: Dec 1, 2026 - Dec 31, 2026",
+        "url": "https://myhartono.com/?dispatch=categories.view&category_id=12146",
+        "product_name": "TV Ready Get Benefit - Dapatkan Hadiah Langsung",
+        "model_number": "",
+        "normal_price": "",
+        "promo_price": ""
+    },
+    {
+        "competitor": "Hartono",
         "title": "Built for battle ~ Beli Laptop prosesor Intel dan dapatkan Game favoritmu!",
         "startDate": "2026-11-27",
         "endDate": "2027-01-31",
@@ -254,7 +254,7 @@
     {
         "competitor": "Hartono",
         "title": "DBS",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=8273",
@@ -266,7 +266,7 @@
     {
         "competitor": "Hartono",
         "title": "UOB",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10144",
@@ -278,7 +278,7 @@
     {
         "competitor": "Hartono",
         "title": "Indodana PayLater",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=8167",
@@ -290,7 +290,7 @@
     {
         "competitor": "Hartono",
         "title": "MANDIRI",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=8172",
@@ -302,7 +302,7 @@
     {
         "competitor": "Hartono",
         "title": "Maybank",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10824",
@@ -338,7 +338,7 @@
     {
         "competitor": "Hartono",
         "title": "PaninBank",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10468",
@@ -350,7 +350,7 @@
     {
         "competitor": "Hartono",
         "title": "MAYAPADA",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10561",
@@ -362,7 +362,7 @@
     {
         "competitor": "Hartono",
         "title": "Jenius Credit Card",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=9554",
@@ -374,7 +374,7 @@
     {
         "competitor": "Hartono",
         "title": "BNI",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=7860",
@@ -386,7 +386,7 @@
     {
         "competitor": "Hartono",
         "title": "BCA",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=9601",
@@ -398,7 +398,7 @@
     {
         "competitor": "Hartono",
         "title": "Danamon",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10513",
@@ -410,7 +410,7 @@
     {
         "competitor": "Hartono",
         "title": "OCBC",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10146",
@@ -422,7 +422,7 @@
     {
         "competitor": "Hartono",
         "title": "BRI",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=9756",
@@ -434,7 +434,7 @@
     {
         "competitor": "Hartono",
         "title": "HSBC",
-        "startDate": "2026-12-01",
+        "startDate": "2026-12-02",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=7810",
@@ -463,18 +463,6 @@
         "details": "Periode Promo: Oct 9, 2026 - Dec 31, 2026",
         "url": "https://myhartono.com/?dispatch=products.view&product_id=142716",
         "product_name": "LG OLED Gratis E-WALLET TRAVEL OR GOLD VOUCHER*",
-        "model_number": "",
-        "normal_price": "",
-        "promo_price": ""
-    },
-    {
-        "competitor": "Hartono",
-        "title": "Hitachi Year End Sale ~ Discount up to Rp1 Juta",
-        "startDate": "2026-10-21",
-        "endDate": "2026-12-02",
-        "details": "Periode Promo: Oct 21, 2026 - Dec 2, 2026",
-        "url": "https://myhartono.com/?dispatch=categories.view&category_id=674",
-        "product_name": "Hitachi Year End Sale ~ Discount up to Rp1 Juta",
         "model_number": "",
         "normal_price": "",
         "promo_price": ""
@@ -517,6 +505,18 @@
     },
     {
         "competitor": "Hartono",
+        "title": "GRATIS Dreame Hair Mini min belanja 8jt!",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-31",
+        "details": "Periode Promo: Dec 1, 2026 - Dec 31, 2026",
+        "url": "https://myhartono.com/?dispatch=categories.view&category_id=12455",
+        "product_name": "GRATIS Dreame Hair Mini min belanja 8jt!",
+        "model_number": "",
+        "normal_price": "",
+        "promo_price": ""
+    },
+    {
+        "competitor": "Hartono",
         "title": "SPECIAL PRICE! Bosch Mixer Accessory Baking Sensation Set MUZS2BS",
         "startDate": "2026-11-04",
         "endDate": "2026-12-31",
@@ -543,8 +543,8 @@
         "competitor": "Hartono",
         "title": "Midea Smart Home Paling Ideal!",
         "startDate": "2026-10-01",
-        "endDate": "2026-12-31",
-        "details": "Periode Promo: Oct 1, 2026 - Dec 31, 2026",
+        "endDate": "2026-12-06",
+        "details": "Periode Promo: Oct 1, 2026 - Dec 6, 2026",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=576",
         "product_name": "Midea Smart Home Paling Ideal!",
         "model_number": "",
@@ -559,18 +559,6 @@
         "details": "Periode Promo: Nov 17, 2026 - Dec 31, 2026",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=11619",
         "product_name": "DISCOUNT up to 50% ~ Tefal Cookware ~ Everyday Cooking!",
-        "model_number": "",
-        "normal_price": "",
-        "promo_price": ""
-    },
-    {
-        "competitor": "Hartono",
-        "title": "Clearance SPECIAL PRICE! Cuckoo Low Watt Rice Cooker 1.8 L CR-1095",
-        "startDate": "2026-11-23",
-        "endDate": "2026-12-31",
-        "details": "Periode Promo: Nov 23, 2026 - Dec 31, 2026",
-        "url": "https://myhartono.com/?dispatch=products.view&product_id=123667",
-        "product_name": "Clearance SPECIAL PRICE! Cuckoo Low Watt Rice Cooker 1.8 L CR-1095",
         "model_number": "",
         "normal_price": "",
         "promo_price": ""
@@ -595,6 +583,18 @@
         "details": "Periode Promo: Dec 1, 2026 - Jan 10, 2028",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=11977",
         "product_name": "TCL TV A400 & A400M TAMBAH Diskon s.d 20%",
+        "model_number": "",
+        "normal_price": "",
+        "promo_price": ""
+    },
+    {
+        "competitor": "Hartono",
+        "title": "TV Ready Get Benefit - Dapatkan Hadiah Langsung",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-31",
+        "details": "Periode Promo: Dec 1, 2026 - Dec 31, 2026",
+        "url": "https://myhartono.com/?dispatch=categories.view&category_id=12146",
+        "product_name": "TV Ready Get Benefit - Dapatkan Hadiah Langsung",
         "model_number": "",
         "normal_price": "",
         "promo_price": ""
