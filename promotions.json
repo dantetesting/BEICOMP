@@ -37,6 +37,18 @@
     },
     {
         "competitor": "Hartono",
+        "title": "Panasonic Year End Sale!",
+        "startDate": "2026-12-07",
+        "endDate": "2027-01-07",
+        "details": "Periode Promo: Dec 7, 2026 - Jan 7, 2027",
+        "url": "https://myhartono.com/?dispatch=categories.view&category_id=11689",
+        "product_name": "Panasonic Year End Sale!",
+        "model_number": "",
+        "normal_price": "",
+        "promo_price": ""
+    },
+    {
+        "competitor": "Hartono",
         "title": "LG OLED Gratis E-WALLET TRAVEL OR GOLD VOUCHER*",
         "startDate": "2026-10-09",
         "endDate": "2026-12-31",
@@ -79,6 +91,18 @@
         "details": "Periode Promo: Jan 1, 2026 - Dec 31, 2026",
         "url": "https://myhartono.com/?dispatch=pages.mobile_view&page_id=1373",
         "product_name": "Belanja Kilat, Ambil Cepat – Click & Collect!",
+        "model_number": "",
+        "normal_price": "",
+        "promo_price": ""
+    },
+    {
+        "competitor": "Hartono",
+        "title": "Alat Kantor Cashback Spesial!",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-31",
+        "details": "Periode Promo: Dec 1, 2026 - Dec 31, 2026",
+        "url": "https://myhartono.com/?dispatch=categories.view&category_id=11516",
+        "product_name": "Alat Kantor Cashback Spesial!",
         "model_number": "",
         "normal_price": "",
         "promo_price": ""
@@ -326,7 +350,7 @@
     {
         "competitor": "Hartono",
         "title": "DBS",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=8273",
@@ -338,7 +362,7 @@
     {
         "competitor": "Hartono",
         "title": "UOB",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10144",
@@ -350,7 +374,7 @@
     {
         "competitor": "Hartono",
         "title": "Indodana PayLater",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=8167",
@@ -362,7 +386,7 @@
     {
         "competitor": "Hartono",
         "title": "MANDIRI",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=8172",
@@ -374,7 +398,7 @@
     {
         "competitor": "Hartono",
         "title": "Maybank",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10824",
@@ -410,7 +434,7 @@
     {
         "competitor": "Hartono",
         "title": "PaninBank",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10468",
@@ -422,7 +446,7 @@
     {
         "competitor": "Hartono",
         "title": "MAYAPADA",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10561",
@@ -434,7 +458,7 @@
     {
         "competitor": "Hartono",
         "title": "Jenius Credit Card",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=9554",
@@ -446,7 +470,7 @@
     {
         "competitor": "Hartono",
         "title": "BNI",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=7860",
@@ -458,7 +482,7 @@
     {
         "competitor": "Hartono",
         "title": "BCA",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=9601",
@@ -470,7 +494,7 @@
     {
         "competitor": "Hartono",
         "title": "Danamon",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10513",
@@ -482,7 +506,7 @@
     {
         "competitor": "Hartono",
         "title": "OCBC",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10146",
@@ -494,7 +518,7 @@
     {
         "competitor": "Hartono",
         "title": "BRI",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=9756",
@@ -506,7 +530,7 @@
     {
         "competitor": "Hartono",
         "title": "HSBC",
-        "startDate": "2026-12-07",
+        "startDate": "2026-12-08",
         "endDate": "2026-12-31",
         "details": "Periode Promo: Hingga Desember 2026Berlaku Setiap Hari",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=7810",
@@ -523,6 +547,18 @@
         "details": "Periode Promo: Sep 30, 2026 - Jan 31, 2027",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=12167",
         "product_name": "Tefal Home Appliances Special Price",
+        "model_number": "",
+        "normal_price": "",
+        "promo_price": ""
+    },
+    {
+        "competitor": "Hartono",
+        "title": "Panasonic Year End Sale!",
+        "startDate": "2026-12-07",
+        "endDate": "2027-01-07",
+        "details": "Periode Promo: Dec 7, 2026 - Jan 7, 2027",
+        "url": "https://myhartono.com/?dispatch=categories.view&category_id=11689",
+        "product_name": "Panasonic Year End Sale!",
         "model_number": "",
         "normal_price": "",
         "promo_price": ""
@@ -559,6 +595,18 @@
         "details": "Periode Promo: Oct 19, 2026 - Jan 7, 2027",
         "url": "https://myhartono.com/?dispatch=categories.view&category_id=10287",
         "product_name": "Philips SPECIAL PRICE! DryCare Hair Dryer & OneBlade Hybrid Shaver",
+        "model_number": "",
+        "normal_price": "",
+        "promo_price": ""
+    },
+    {
+        "competitor": "Hartono",
+        "title": "Alat Kantor Cashback Spesial!",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-31",
+        "details": "Periode Promo: Dec 1, 2026 - Dec 31, 2026",
+        "url": "https://myhartono.com/?dispatch=categories.view&category_id=11516",
+        "product_name": "Alat Kantor Cashback Spesial!",
         "model_number": "",
         "normal_price": "",
         "promo_price": ""
